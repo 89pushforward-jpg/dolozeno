@@ -760,5 +760,53 @@
     "large": "/assets/article-images/arsia-mons-ledovy-mrak-hero-v1-1600.webp",
     "width": 1600,
     "height": 900
+  },
+  "img/lunochod-1-laserovy-odraz-hero-v1.jpg": {
+    "small": "/assets/article-images/lunochod-1-laserovy-odraz-hero-v1-720.webp",
+    "large": "/assets/article-images/lunochod-1-laserovy-odraz-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/ryugu-pet-bazi-dna-rna-hero-v1.jpg": {
+    "small": "/assets/article-images/ryugu-pet-bazi-dna-rna-hero-v1-720.webp",
+    "large": "/assets/article-images/ryugu-pet-bazi-dna-rna-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/rendlesham-haltuv-zapis-hero-v1.jpg": {
+    "small": "/assets/article-images/rendlesham-haltuv-zapis-hero-v1-720.webp",
+    "large": "/assets/article-images/rendlesham-haltuv-zapis-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/venera-13-127-minut-hero-v1.jpg": {
+    "small": "/assets/article-images/venera-13-127-minut-hero-v1-720.webp",
+    "large": "/assets/article-images/venera-13-127-minut-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/vikingove-v-americe-1021-hero-v1.jpg": {
+    "small": "/assets/article-images/vikingove-v-americe-1021-hero-v1-720.webp",
+    "large": "/assets/article-images/vikingove-v-americe-1021-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/parkes-perytony-mikrovlnka-hero-v1.jpg": {
+    "small": "/assets/article-images/parkes-perytony-mikrovlnka-hero-v1-720.webp",
+    "large": "/assets/article-images/parkes-perytony-mikrovlnka-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/chankillo-slunecni-kalendar-hero-v1.jpg": {
+    "small": "/assets/article-images/chankillo-slunecni-kalendar-hero-v1-720.webp",
+    "large": "/assets/article-images/chankillo-slunecni-kalendar-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/bruna-jupiter-obri-viry-hero-v1.jpg": {
+    "small": "/assets/article-images/bruna-jupiter-obri-viry-hero-v1-720.webp",
+    "large": "/assets/article-images/bruna-jupiter-obri-viry-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
   }
 }

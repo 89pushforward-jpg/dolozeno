@@ -1577,5 +1577,109 @@
         "articleSource": "https://eventhorizontelescope.org/blog/wobbling-shadow-m87-black-hole"
       }
     ]
+  },
+  "lunochod-1-laserovy-odraz": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Měsíc",
+        "place": "Lunochod 1 · Měsíc",
+        "precision": "body",
+        "note": "Schematická značka tělesa, kterého se článek týká.",
+        "articleSource": "https://tmurphy.physics.ucsd.edu/papers/Icarus-211-1103.pdf"
+      }
+    ]
+  },
+  "ryugu-pet-bazi-dna-rna": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Malá tělesa",
+        "place": "Ryugu · sonda Hayabusa2",
+        "precision": "body",
+        "note": "Schematická značka tělesa, kterého se článek týká.",
+        "articleSource": "https://www.nature.com/articles/s41550-026-02791-z"
+      }
+    ]
+  },
+  "rendlesham-haltuv-zapis": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 52.0844243,
+        "lon": 1.4301617,
+        "place": "Rendlesham Forest · návštěvnický bod",
+        "precision": "locality",
+        "note": "Značka označuje přístup k lesu, kde vede tematická stezka.",
+        "source": "https://www.forestryengland.uk/rendlesham-forest",
+        "articleSource": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/postwar/ufo-reports/"
+      }
+    ]
+  },
+  "venera-13-127-minut": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Venuše",
+        "place": "Venuše · místo přistání Veněry 13",
+        "precision": "body",
+        "note": "Schematická značka tělesa, kterého se článek týká.",
+        "articleSource": "https://science.nasa.gov/wp-content/uploads/2023/09/DSC_monograph24.pdf"
+      }
+    ]
+  },
+  "vikingove-v-americe-1021": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 51.5952778,
+        "lon": -55.5330555,
+        "place": "L’Anse aux Meadows · severské sídlo",
+        "precision": "locality",
+        "note": "Bod označuje archeologickou lokalitu.",
+        "source": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=ACGTK",
+        "articleSource": "https://www.nature.com/articles/s41586-021-03972-8"
+      }
+    ]
+  },
+  "parkes-perytony-mikrovlnka": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": -32.9984,
+        "lon": 148.2637,
+        "place": "Parkes · radioteleskop Murriyang",
+        "precision": "locality",
+        "note": "Bod označuje observatoř, kde byly perytony zachyceny.",
+        "source": "https://www.csiro.au/en/about/facilities-collections/atnf/parkes-radio-telescope",
+        "articleSource": "https://doi.org/10.1088/0004-637X/727/1/18"
+      }
+    ]
+  },
+  "chankillo-slunecni-kalendar": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": -9.556861,
+        "lon": -78.235917,
+        "place": "Chankillo · archeoastronomický komplex",
+        "precision": "locality",
+        "note": "Bod označuje komplex zapsaný na seznamu UNESCO.",
+        "source": "https://whc.unesco.org/en/list/1624/maps/",
+        "articleSource": "https://doi.org/10.1126/science.1136415"
+      }
+    ]
+  },
+  "bruna-jupiter-obri-viry": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Jupiter",
+        "place": "Jupiter · cyklony u jižního pólu",
+        "precision": "body",
+        "note": "Schematická značka tělesa, kterého se článek týká.",
+        "articleSource": "https://www.jpl.nasa.gov/images/pia24968-movement-at-jupiters-south-pole/"
+      }
+    ]
   }
 }
