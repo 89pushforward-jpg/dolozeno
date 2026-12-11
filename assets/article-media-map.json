@@ -808,5 +808,83 @@
     "large": "/assets/article-images/bruna-jupiter-obri-viry-hero-v1-1600.webp",
     "width": 1600,
     "height": 900
+  },
+  "img/west-ford-medene-jehlicky-hero-v1.jpg": {
+    "small": "/assets/article-images/west-ford-medene-jehlicky-hero-v1-720.webp",
+    "large": "/assets/article-images/west-ford-medene-jehlicky-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/hannyin-objekt-svetelna-ozvena-hero-v1.jpg": {
+    "small": "/assets/article-images/hannyin-objekt-svetelna-ozvena-hero-v1-720.webp",
+    "large": "/assets/article-images/hannyin-objekt-svetelna-ozvena-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/ensisheim-spoutany-meteorit-hero-v1.jpg": {
+    "small": "/assets/article-images/ensisheim-spoutany-meteorit-hero-v1-720.webp",
+    "large": "/assets/article-images/ensisheim-spoutany-meteorit-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/supernova-refsdal-predpovezeny-obraz-hero-v1.jpg": {
+    "small": "/assets/article-images/supernova-refsdal-predpovezeny-obraz-hero-v1-720.webp",
+    "large": "/assets/article-images/supernova-refsdal-predpovezeny-obraz-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/babylonske-tabulky-jupiter-hero-v1.jpg": {
+    "small": "/assets/article-images/babylonske-tabulky-jupiter-hero-v1-720.webp",
+    "large": "/assets/article-images/babylonske-tabulky-jupiter-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/frb-20200120e-hvezdokupa-m81-hero-v1.jpg": {
+    "small": "/assets/article-images/frb-20200120e-hvezdokupa-m81-hero-v1-720.webp",
+    "large": "/assets/article-images/frb-20200120e-hvezdokupa-m81-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/middle-east-object-zaznam-aaro-hero-v1.jpg": {
+    "small": "/assets/article-images/middle-east-object-zaznam-aaro-hero-v1-720.webp",
+    "large": "/assets/article-images/middle-east-object-zaznam-aaro-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/surveyor-3-kamera-z-mesice-hero-v1.jpg": {
+    "small": "/assets/article-images/surveyor-3-kamera-z-mesice-hero-v1-720.webp",
+    "large": "/assets/article-images/surveyor-3-kamera-z-mesice-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/wispit-2-rodici-se-planety-hero-v1.jpg": {
+    "small": "/assets/article-images/wispit-2-rodici-se-planety-hero-v1-720.webp",
+    "large": "/assets/article-images/wispit-2-rodici-se-planety-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/goseck-brana-pro-slunce-hero-v1.jpg": {
+    "small": "/assets/article-images/goseck-brana-pro-slunce-hero-v1-720.webp",
+    "large": "/assets/article-images/goseck-brana-pro-slunce-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/dsoc-kocour-poslany-laserem-hero-v1.jpg": {
+    "small": "/assets/article-images/dsoc-kocour-poslany-laserem-hero-v1-720.webp",
+    "large": "/assets/article-images/dsoc-kocour-poslany-laserem-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/tun-chuang-hvezdny-atlas-hero-v1.jpg": {
+    "small": "/assets/article-images/tun-chuang-hvezdny-atlas-hero-v1-720.webp",
+    "large": "/assets/article-images/tun-chuang-hvezdny-atlas-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/stardust-glycin-z-komety-hero-v1.jpg": {
+    "small": "/assets/article-images/stardust-glycin-z-komety-hero-v1-720.webp",
+    "large": "/assets/article-images/stardust-glycin-z-komety-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
   }
 }

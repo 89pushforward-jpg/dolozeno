@@ -1681,5 +1681,198 @@
         "articleSource": "https://www.jpl.nasa.gov/images/pia24968-movement-at-jupiters-south-pole/"
       }
     ]
+  },
+  "west-ford-medene-jehlicky": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Země",
+        "place": "Země · experiment na oběžné dráze",
+        "precision": "body",
+        "note": "Schematické umístění na mapě Sluneční soustavy.",
+        "articleSource": "https://orbitaldebris.jsc.nasa.gov/quarterly-news/pdfs/ODQNv17i4.pdf"
+      }
+    ]
+  },
+  "hannyin-objekt-svetelna-ozvena": {
+    "view": "hluboky-vesmir",
+    "locations": [
+      {
+        "ra": 145.26703,
+        "dec": 34.73272,
+        "precision": "object",
+        "place": "IC 2497 · galaxie u Hannyina objektu",
+        "source": "https://simbad.u-strasbg.fr/simbad/sim-basic?Ident=IC+2497",
+        "note": "Bod označuje objekt nebo lokalitu, které se článek týká.",
+        "articleSource": "https://science.nasa.gov/asset/hubble/hubble-snaps-image-of-space-oddity/"
+      }
+    ]
+  },
+  "ensisheim-spoutany-meteorit": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 47.8667,
+        "lon": 7.35,
+        "precision": "locality",
+        "place": "Ensisheim · oblast historického pádu",
+        "source": "https://www.lpi.usra.edu/meteor/metbull.php?code=10039",
+        "note": "Bod označuje objekt nebo lokalitu, které se článek týká.",
+        "articleSource": "https://doi.org/10.3931/e-rara-29215"
+      }
+    ]
+  },
+  "supernova-refsdal-predpovezeny-obraz": {
+    "view": "hluboky-vesmir",
+    "locations": [
+      {
+        "ra": 177.3961666666667,
+        "dec": 22.403038888888887,
+        "precision": "object",
+        "place": "MACS J1149.6+2223 · pole supernovy Refsdal",
+        "source": "https://science.nasa.gov/asset/hubble/compass-and-scale-image-for-sn-refsdal-and-macs-j114962223/",
+        "note": "Bod označuje objekt nebo lokalitu, které se článek týká.",
+        "articleSource": "https://air.unimi.it/bitstream/2434/433174/2/Grillo_AstrophysicalJournal_%20ReefsdalMeetsPopper_2016.pdf"
+      }
+    ]
+  },
+  "babylonske-tabulky-jupiter": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Jupiter",
+        "place": "Jupiter · pohyb zaznamenaný v tabulkách",
+        "precision": "body",
+        "note": "Schematické umístění na mapě Sluneční soustavy.",
+        "articleSource": "https://userpage.fu-berlin.de/ossendrijver/ossendrijver-2016-science-all.pdf"
+      }
+    ]
+  },
+  "frb-20200120e-hvezdokupa-m81": {
+    "view": "hluboky-vesmir",
+    "locations": [
+      {
+        "ra": 149.47791,
+        "dec": 68.8169,
+        "precision": "object",
+        "place": "FRB 20200120E · hvězdokupa u M81",
+        "source": "https://doi.org/10.1038/s41586-021-04354-w",
+        "note": "Bod označuje objekt nebo lokalitu, které se článek týká.",
+        "articleSource": "https://doi.org/10.1038/s41586-021-04354-w"
+      }
+    ]
+  },
+  "middle-east-object-zaznam-aaro": {
+    "view": "zeme",
+    "locations": [],
+    "note": "Veřejný záznam uvádí širší oblast Blízkého východu. Přesné místo nebylo zveřejněno."
+  },
+  "surveyor-3-kamera-z-mesice": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Měsíc",
+        "place": "Měsíc · Surveyor 3 a Apollo 12",
+        "precision": "body",
+        "note": "Schematické umístění na mapě Sluneční soustavy.",
+        "articleSource": "https://www.nasa.gov/history/55-years-ago-apollo-12-makes-a-pinpoint-landing-on-the-moon/"
+      }
+    ]
+  },
+  "wispit-2-rodici-se-planety": {
+    "view": "hluboky-vesmir",
+    "locations": [
+      {
+        "ra": 290.820999,
+        "dec": -7.682082,
+        "precision": "object",
+        "place": "Soustava WISPIT 2",
+        "source": "https://exoplanetarchive.ipac.caltech.edu/overview/WISPIT%202%20b",
+        "note": "Bod označuje objekt nebo lokalitu, které se článek týká.",
+        "articleSource": "https://arxiv.org/abs/2603.22085"
+      }
+    ]
+  },
+  "goseck-brana-pro-slunce": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 51.19836,
+        "lon": 11.86461,
+        "precision": "locality",
+        "place": "Goseck · neolitický kruhový areál",
+        "source": "https://www.landesmuseum-vorgeschichte.de/fileadmin/landesmuseum/alle/pdf/pdf_himmelswege/goseck_discovery_map.pdf",
+        "note": "Bod označuje objekt nebo lokalitu, které se článek týká.",
+        "articleSource": "https://idw-online.de/de/news818930"
+      }
+    ]
+  },
+  "dsoc-kocour-poslany-laserem": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 33.3563,
+        "lon": -116.865,
+        "precision": "locality",
+        "place": "Palomar · pozemní přijímač DSOC",
+        "source": "https://www.nasa.gov/mission/deep-space-optical-communications-dsoc/",
+        "note": "Bod označuje objekt nebo lokalitu, které se článek týká.",
+        "articleSource": "https://www.nasa.gov/technology/nasas-tech-demo-streams-first-video-from-deep-space-via-laser/"
+      }
+    ]
+  },
+  "tun-chuang-hvezdny-atlas": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 40.03722,
+        "lon": 94.80417,
+        "precision": "locality",
+        "place": "Tun-chuang · jeskyně Mo-kao",
+        "source": "https://whc.unesco.org/en/list/440",
+        "note": "Bod označuje objekt nebo lokalitu, které se článek týká.",
+        "articleSource": "https://www.epfl.ch/labs/lastro/wp-content/uploads/2018/07/Annexe-05-Bonnet-Bidaud_et_al_2009_DunhuangStarAtlas.pdf"
+      }
+    ]
+  },
+  "stardust-glycin-z-komety": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Malá tělesa",
+        "place": "Kometa 81P/Wild 2 · mise Stardust",
+        "precision": "body",
+        "note": "Schematické umístění na mapě Sluneční soustavy.",
+        "articleSource": "https://science.gsfc.nasa.gov/sed/content/uploadFiles/publication_files/Elsila2009.pdf"
+      }
+    ]
+  },
+  "spis-antarktida-pod-ledem": {
+    "view": "zeme",
+    "locations": [
+      {
+        "place": "Letiště Teniente Rodolfo Marsh · ostrov krále Jiřího",
+        "lat": -62.19083333333333,
+        "lon": -58.986666666666665,
+        "precision": "locality",
+        "note": "Ve spisu se zde odehrává příběh letu Ethana Gua.",
+        "source": "https://aipchile.dgac.gob.cl/aerodromo/show?designador=SCRM",
+        "articleSource": "https://herohero.co/zestfulbjtkaipdhbovp/post/bjtkaipdhbovprqvdnoracraqtgilg"
+      }
+    ]
+  },
+  "spis-sfinga": {
+    "view": "zeme",
+    "locations": [
+      {
+        "place": "Velká sfinga · Gíza",
+        "lat": 29.97528,
+        "lon": 31.13758,
+        "precision": "locality",
+        "note": "Bod označuje Velkou sfingu u Rachefova pyramidového komplexu.",
+        "source": "https://egymonuments.gov.eg/monuments/the-great-sphinx/",
+        "articleSource": "https://herohero.co/zestfulbjtkaipdhbovp/post/bjtkaipdhbovpihqiannkqvcraxqva"
+      }
+    ]
   }
 }
