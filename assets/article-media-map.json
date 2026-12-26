@@ -886,5 +886,29 @@
     "large": "/assets/article-images/stardust-glycin-z-komety-hero-v1-1600.webp",
     "width": 1600,
     "height": 900
+  },
+  "img/levelland-ufo-vypadky-aut-hero-v1.jpg": {
+    "small": "/assets/article-images/levelland-ufo-vypadky-aut-hero-v1-720.webp",
+    "large": "/assets/article-images/levelland-ufo-vypadky-aut-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/ldef-eroze-druzice-hero-v1.jpg": {
+    "small": "/assets/article-images/ldef-eroze-druzice-hero-v1-720.webp",
+    "large": "/assets/article-images/ldef-eroze-druzice-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/sn1987a-skryte-jadro-hero-v1.jpg": {
+    "small": "/assets/article-images/sn1987a-skryte-jadro-hero-v1-720.webp",
+    "large": "/assets/article-images/sn1987a-skryte-jadro-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/znamja-kosmicke-zrcadlo-hero-v1.jpg": {
+    "small": "/assets/article-images/znamja-kosmicke-zrcadlo-hero-v1-720.webp",
+    "large": "/assets/article-images/znamja-kosmicke-zrcadlo-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
   }
 }

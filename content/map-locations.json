@@ -1874,5 +1874,71 @@
         "articleSource": "https://herohero.co/zestfulbjtkaipdhbovp/post/bjtkaipdhbovpihqiannkqvcraxqva"
       }
     ]
+  },
+  "levelland-ufo-vypadky-aut": {
+    "view": "zeme",
+    "locations": [
+      {
+        "place": "Levelland · oblast hlášení z roku 1957",
+        "lat": 33.5805999,
+        "lon": -102.3635048,
+        "precision": "locality",
+        "note": "Bod označuje město a přibližnou oblast hlášení.",
+        "source": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_incplace_tx.html",
+        "articleSource": "https://catalog.archives.gov/id/28972840"
+      }
+    ]
+  },
+  "ldef-eroze-druzice": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Země",
+        "place": "Země · nízká oběžná dráha LDEF",
+        "precision": "body",
+        "note": "Schematická značka Země pro experiment na nízké oběžné dráze.",
+        "articleSource": "https://www.nasa.gov/general/35-years-ago-sts-32-returns-the-long-duration-exposure-facility/"
+      }
+    ]
+  },
+  "sn1987a-skryte-jadro": {
+    "view": "hluboky-vesmir",
+    "locations": [
+      {
+        "ra": 83.86679166666666,
+        "dec": -69.26994444444445,
+        "place": "SN 1987A · Velký Magellanův oblak",
+        "precision": "object",
+        "note": "Směr k pozůstatku supernovy SN 1987A.",
+        "source": "https://science.nasa.gov/asset/webb/supernova-1987a-nircam-compass-image/",
+        "articleSource": "https://www.science.org/doi/10.1126/science.adj5796"
+      }
+    ]
+  },
+  "znamja-kosmicke-zrcadlo": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Země",
+        "place": "Země · pokus Znamja u stanice Mir",
+        "precision": "body",
+        "note": "Schematická značka pro experiment z února 1993 na oběžné dráze Země.",
+        "articleSource": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4225/documentation/mhh/mirhh-part2.pdf"
+      }
+    ]
+  },
+  "spis-pyramidy-hrobky-nebo-stroje": {
+    "view": "zeme",
+    "locations": [
+      {
+        "place": "Velká pyramida · Gíza",
+        "lat": 29.97917,
+        "lon": 31.13417,
+        "precision": "locality",
+        "note": "Bod označuje Chufuovu pyramidu, hlavní téma Velkého spisu.",
+        "source": "https://egymonuments.gov.eg/monuments/the-great-pyramid/",
+        "articleSource": "https://herohero.co/zestfulbjtkaipdhbovp/post/bjtkaipdhbovpadcfpwkzhlfmqrhtzkokog"
+      }
+    ]
   }
 }
