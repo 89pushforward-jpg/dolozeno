@@ -1940,5 +1940,361 @@
         "articleSource": "https://herohero.co/zestfulbjtkaipdhbovp/post/bjtkaipdhbovpadcfpwkzhlfmqrhtzkokog"
       }
     ]
+  },
+  "murchison-hvezdny-prach": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": -36.62,
+        "lon": 145.22,
+        "place": "Murchison · Austrálie",
+        "precision": "locality",
+        "note": "Oblast pádu meteoritu v roce 1969.",
+        "source": "https://www.lpi.usra.edu/meteor/metbull.php?code=16875",
+        "articleSource": "https://www.lpi.usra.edu/meteor/metbull.php?code=16875"
+      }
+    ]
+  },
+  "genesis-padak": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 40.095,
+        "lon": -113.5,
+        "place": "Utah · zkušební prostor v poušti",
+        "precision": "locality",
+        "note": "Přibližná oblast dopadu návratového pouzdra Genesis.",
+        "source": "https://www.jpl.nasa.gov/news/genesis-mission-status-report/",
+        "articleSource": "https://www.jpl.nasa.gov/news/genesis-mission-status-report/"
+      }
+    ]
+  },
+  "frb-200428-galakticky-zablesk": {
+    "view": "hluboky-vesmir",
+    "locations": [
+      {
+        "ra": 293.732,
+        "dec": 21.89672,
+        "place": "SGR 1935+2154",
+        "precision": "object",
+        "note": "Směr k magnetaru spojenému se zábleskem FRB 200428.",
+        "source": "https://simbad.harvard.edu/simbad/sim-id?Ident=NAME+Sgr+J1935%2B2154",
+        "articleSource": "https://www.nature.com/articles/s41586-020-2863-y"
+      }
+    ]
+  },
+  "hipparchos-hvezdy-pod-textem": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 28.5559,
+        "lon": 33.976,
+        "place": "Klášter svaté Kateřiny · Sinaj",
+        "precision": "locality",
+        "note": "Místo spojené s rukopisem, nikoli určené působiště jeho autora.",
+        "source": "https://doi.org/10.1177/00218286221128289",
+        "articleSource": "https://doi.org/10.1177/00218286221128289"
+      }
+    ]
+  },
+  "huygens-ztracene-snimky-titanu": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Titan",
+        "place": "Huygens · Titan",
+        "precision": "body",
+        "note": "Schematické umístění u příslušného tělesa Sluneční soustavy.",
+        "source": "https://archives.esac.esa.int/psa/ftp/CASSINI-HUYGENS/DWE/HP-SSA-DWE-2-3-DESCENT-V1.0/DOCUMENT/HEALTH_CHECK.PDF",
+        "articleSource": "https://archives.esac.esa.int/psa/ftp/CASSINI-HUYGENS/DWE/HP-SSA-DWE-2-3-DESCENT-V1.0/DOCUMENT/HEALTH_CHECK.PDF"
+      }
+    ]
+  },
+  "ngc2264-vanocni-stromek": {
+    "view": "hluboky-vesmir",
+    "locations": [
+      {
+        "ra": 100.21667,
+        "dec": 9.87694,
+        "place": "NGC 2264 · Jednorožec",
+        "precision": "object",
+        "note": "Střed oblasti na snímku observatoře Chandra.",
+        "source": "https://chandra.si.edu/photo/2023/ngc2264/",
+        "articleSource": "https://www.chandra.si.edu/photo/2023/ngc2264/"
+      }
+    ]
+  },
+  "rb47-svetlo-signal-a-archiv": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 32.81,
+        "lon": -98.11,
+        "place": "Mineral Wells · Texas",
+        "precision": "locality",
+        "note": "Oblast závěrečné fáze letu RB-47 podle rozboru Jamese McDonalda. Bod neudává polohu světla.",
+        "source": "https://kirkmcd.princeton.edu/JEMcDonald/mcdonald_aa_9_7_66_71.pdf",
+        "articleSource": "https://kirkmcd.princeton.edu/JEMcDonald/mcdonald_aa_9_7_66_71.pdf"
+      }
+    ]
+  },
+  "hoba-meteorit-bez-krateru": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": -19.5929,
+        "lon": 17.9338,
+        "place": "Meteorit Hoba · Namibie",
+        "precision": "locality",
+        "note": "Poloha železného meteoritu na farmě Hoba West.",
+        "source": "https://iugs-geoheritage.org/geoheritage_sites/the-hoba-meteorite/",
+        "articleSource": "https://iugs-geoheritage.org/geoheritage_sites/the-hoba-meteorite/"
+      }
+    ]
+  },
+  "giotto-zasah-kometarnim-prachem": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Malá tělesa",
+        "place": "Giotto · Halleyova kometa",
+        "precision": "body",
+        "note": "Symbol pro setkání sondy s kometou, nikoli aktuální poloha komety.",
+        "source": "https://www.esa.int/missions/about-us/directorates/science/giotto-overview",
+        "articleSource": "https://www.esa.int/missions/about-us/directorates/science/giotto-overview"
+      }
+    ]
+  },
+  "gorman-svetlo-a-souboj": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 46.877,
+        "lon": -96.79,
+        "place": "Fargo · Severní Dakota",
+        "precision": "locality",
+        "note": "Město, nad kterým pilot pozoroval světlo.",
+        "source": "https://www.nicap.org/docs/MAXW-PBB4-744-750.pdf",
+        "articleSource": "https://www.nicap.org/docs/MAXW-PBB4-744-750.pdf"
+      }
+    ]
+  },
+  "prospero-uspech-zrusene-rakety": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": -30.96,
+        "lon": 136.5,
+        "place": "Woomera · Austrálie",
+        "precision": "locality",
+        "note": "Oblast startu rakety Black Arrow s družicí Prospero.",
+        "source": "https://collection.sciencemuseumgroup.org.uk/objects/co40258",
+        "articleSource": "https://collection.sciencemuseumgroup.org.uk/objects/co40258"
+      }
+    ]
+  },
+  "nordlingen-diamanty-ve-zdech": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 48.851,
+        "lon": 10.489,
+        "place": "Nördlingen · Německo",
+        "precision": "locality",
+        "note": "Historické centrum města uvnitř impaktního kráteru Ries.",
+        "source": "https://www.lfu.bayern.de/geologie/meteorite/ries/daniel/index.htm",
+        "articleSource": "https://www.lfu.bayern.de/geologie/meteorite/ries/daniel/index.htm"
+      }
+    ]
+  },
+  "montana-film-a-identifikace": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 47.505,
+        "lon": -111.3,
+        "place": "Great Falls · Montana",
+        "precision": "locality",
+        "note": "Město, kde Nick Mariana pořídil záznam.",
+        "source": "https://files.ncas.org/condon/text/case47.htm",
+        "articleSource": "https://files.ncas.org/condon/text/case47.htm"
+      }
+    ]
+  },
+  "echo-balon-a-telefon": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Země",
+        "place": "Echo 1 · oběžná dráha Země",
+        "precision": "body",
+        "note": "Schematické umístění u příslušného tělesa Sluneční soustavy.",
+        "source": "https://www.nasa.gov/image-article/50-years-of-communications-space/",
+        "articleSource": "https://www.nasa.gov/image-article/50-years-of-communications-space/"
+      }
+    ]
+  },
+  "erg-chech-ztraceny-svet": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 26.032,
+        "lon": -1.611,
+        "place": "Erg Chech 002 · Alžírsko",
+        "precision": "locality",
+        "note": "Oblast nálezu podle Meteoritical Bulletin.",
+        "source": "https://www.lpi.usra.edu/meteor/metbull.php?code=72475",
+        "articleSource": "https://arxiv.org/pdf/2105.01911"
+      }
+    ]
+  },
+  "lubbock-svetla-a-svedectvi": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 33.58,
+        "lon": -101.85,
+        "place": "Lubbock · Texas",
+        "precision": "locality",
+        "note": "Město, odkud pocházejí pozorování světel.",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Project_Blue_Book%2C_BBA-PBSR2-300.pdf",
+        "articleSource": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Project_Blue_Book%2C_BBA-PBSR2-300.pdf"
+      }
+    ]
+  },
+  "mariner-mars-pastelky": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Mars",
+        "place": "Mariner 4 · průlet kolem Marsu",
+        "precision": "body",
+        "note": "Schematické umístění u příslušného tělesa Sluneční soustavy.",
+        "source": "https://www.jpl.nasa.gov/images/pia14033-first-tv-image-of-mars-hand-colored/",
+        "articleSource": "https://www.jpl.nasa.gov/images/pia14033-first-tv-image-of-mars-hand-colored/"
+      }
+    ]
+  },
+  "eglin-radar-a-jistic": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 30.48,
+        "lon": -86.525,
+        "place": "Základna Eglin · Florida",
+        "precision": "locality",
+        "note": "Poloha základny. Pozorování proběhlo ve výcvikovém prostoru nad Mexickým zálivem.",
+        "source": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Eglin_UAP_2_508_.pdf",
+        "articleSource": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/Case_Resolution_of_Eglin_UAP_2_508_.pdf"
+      }
+    ]
+  },
+  "nasa-vodni-system-rampa-39b": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 28.627,
+        "lon": -80.621,
+        "place": "Kennedyho vesmírné středisko · rampa 39B",
+        "precision": "locality",
+        "note": "Startovací rampa s vodním systémem pro tlumení hluku.",
+        "source": "https://www.nasa.gov/image-article/water-flows-launch-pad-39b-deluge-test/",
+        "articleSource": "https://www.nasa.gov/image-article/water-flows-launch-pad-39b-deluge-test/"
+      }
+    ]
+  },
+  "phoenix-mizejici-led": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Mars",
+        "place": "Phoenix · severní pláně Marsu",
+        "precision": "body",
+        "note": "Schematické umístění u příslušného tělesa Sluneční soustavy.",
+        "source": "https://www.jpl.nasa.gov/news/bright-chunks-at-phoenix-landers-mars-site-must-have-been-ice/",
+        "articleSource": "https://www.jpl.nasa.gov/news/bright-chunks-at-phoenix-landers-mars-site-must-have-been-ice/"
+      }
+    ]
+  },
+  "newgrange-slunecni-paprsek": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 53.695,
+        "lon": -6.475,
+        "place": "Newgrange · Irsko",
+        "precision": "locality",
+        "note": "Poloha chodbové hrobky v údolí řeky Boyne.",
+        "source": "https://heritageireland.ie/visit/newgrange-winter-solstice/",
+        "articleSource": "https://heritageireland.ie/visit/newgrange-winter-solstice/"
+      }
+    ]
+  },
+  "lageos-vzkaz-budoucnosti": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Země",
+        "place": "LAGEOS · oběžná dráha Země",
+        "precision": "body",
+        "note": "Schematické umístění u příslušného tělesa Sluneční soustavy.",
+        "source": "https://www.nasa.gov/missions/lageos/lageos-an-earth-science-mission-built-for-enduring-precision/",
+        "articleSource": "https://www.nasa.gov/missions/lageos/lageos-an-earth-science-mission-built-for-enduring-precision/"
+      }
+    ]
+  },
+  "mimas-skryty-ocean": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Mimas",
+        "place": "Mimas · měsíc Saturnu",
+        "precision": "body",
+        "note": "Schematické umístění u příslušného tělesa Sluneční soustavy.",
+        "source": "https://www.nature.com/articles/s41586-023-06975-9",
+        "articleSource": "https://www.nature.com/articles/s41586-023-06975-9"
+      }
+    ]
+  },
+  "charon-cerveny-pol": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Charon",
+        "place": "Charon · měsíc Pluta",
+        "precision": "body",
+        "note": "Schematické umístění u příslušného tělesa Sluneční soustavy.",
+        "source": "https://doi.org/10.1051/0004-6361/202558817",
+        "articleSource": "https://doi.org/10.1051/0004-6361/202558817"
+      }
+    ]
+  },
+  "socorro-stopy-ufo": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 34.058,
+        "lon": -106.89,
+        "place": "Socorro · Nové Mexiko",
+        "precision": "locality",
+        "note": "Přibližná oblast případu z dubna 1964.",
+        "source": "https://www.war.gov/medialink/ufo/release_1/65_hs1-834228961_62-hq-83894_serial_438.pdf",
+        "articleSource": "https://www.war.gov/medialink/ufo/release_1/65_hs1-834228961_62-hq-83894_serial_438.pdf"
+      }
+    ]
+  },
+  "disk-z-nebry-skryte-hvezdy": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 51.284,
+        "lon": 11.521,
+        "place": "Mittelberg u Nebry · Německo",
+        "precision": "locality",
+        "note": "Oblast nálezu nebeského disku.",
+        "source": "https://www.landesmuseum-vorgeschichte.de/en/nebra-sky-disc/the-phases-of-the-sky-disc",
+        "articleSource": "https://www.landesmuseum-vorgeschichte.de/en/nebra-sky-disc/the-phases-of-the-sky-disc"
+      }
+    ]
   }
 }

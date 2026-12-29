@@ -5,7 +5,13 @@ const urls=[...read('content/legacy-sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)
 const sitemap=fs.readFileSync(path.join(ROOT,'dist/sitemap.xml'),'utf8');
 const originalSnapshot=json('content/original-articles.json');
 const historicalFeed=model.original.slice(0,originalSnapshot.length).map((a,i)=>i===91?{...a,id:originalSnapshot[i].id}:a);
-check('93 historical entries preserved; approved duplicate ID repaired',JSON.stringify(historicalFeed)===JSON.stringify(originalSnapshot)&&model.original[91].id==='mars-leopardi-skvrny-2');
+// Voyager retains its original URL, publication date, image and discussion.
+const voyager=historicalFeed[33];
+check('Voyager 1: reviewed radio update',voyager.id==='voyager-svetelny-den'&&
+ require('node:crypto').createHash('sha256').update(JSON.stringify(voyager)).digest('hex')==='e48f1ba4282e71763ddca9fe13c85d7b9905083b945effafdf40b9bc03475047');
+const expected=structuredClone(originalSnapshot);
+for(const key of ['hook','title','teaser','body','verdikt','sources']) expected[33][key]=voyager[key];
+check('Historical entries preserved including reviewed Voyager revision and duplicate ID repair',JSON.stringify(historicalFeed)===JSON.stringify(expected)&&model.original[91].id==='mars-leopardi-skvrny-2');
 check('93 existing article URLs preserved',urls.length===93&&urls.every(u=>model.articles.some(a=>a._url===u)));
 check('all article URLs unique',new Set(model.articles.map(a=>a._url)).size===model.articles.length);
 for(const a of model.articles){if(a.status==='retired'){check(a._slug+' removed from sitemap',!sitemap.includes('https://dolozeno.cz'+a._url));check(a._slug+' removed page',!fs.existsSync(path.join(ROOT,'dist',a._url)));continue;}const before=model.original[a._index];if(!before)continue;const html=fs.readFileSync(path.join(ROOT,'dist',a._url),'utf8');

@@ -9,6 +9,28 @@
  document.addEventListener('click',e=>{if(nav?.classList.contains('open')&&!nav.contains(e.target)&&!menu.contains(e.target))setMenu(false)});
  mobileNav.addEventListener('change',()=>setMenu(false));setMenu(false);
  for(const b of document.querySelectorAll('[data-video]'))b.addEventListener('click',()=>{const id=b.dataset.video;if(!/^[\w-]{11}$/.test(id))return;const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1';f.title='Video k článku';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;b.replaceWith(f)});
+ const shortLinks = [...document.querySelectorAll('[data-short]')];
+ let playing;
+ for (const link of shortLinks) link.addEventListener('click',event=>{
+   if(event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+   const id=link.dataset.short;
+   if(!/^[\w-]{11}$/.test(id)) return;
+   event.preventDefault();
+   if(playing) playing.frame.replaceWith(playing.link);
+   const frame=document.createElement('iframe');
+   frame.title=link.getAttribute('aria-label');
+   frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+   frame.allowFullscreen=true;
+   frame.referrerPolicy='strict-origin-when-cross-origin';
+   frame.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1&rel=0';
+   playing={frame,link};
+   link.replaceWith(frame);
+   frame.focus({preventScroll:true});
+ });
+ if(shortLinks.length) window.addEventListener('pagehide',()=>{
+   if(playing) playing.frame.replaceWith(playing.link);
+   playing=null;
+ });
  const form=document.querySelector('#filters');if(!form)return;
  const q=document.querySelector('#q'),topic=document.querySelector('#topic'),month=document.querySelector('#month'),legacy=document.querySelector('#legacy-type'),cards=[...document.querySelectorAll('#article-grid .article-card')],pagers=[...document.querySelectorAll('.pagination')],count=document.querySelector('#result-count'),empty=document.querySelector('#empty');
  let type='',page=1,index=null,pending=false;const size=10;
@@ -28,5 +50,17 @@
  let timer; q.addEventListener('input',()=>{page=1;clearTimeout(timer);timer=setTimeout(()=>render(),120)});topic.addEventListener('change',()=>{page=1;render()});month.addEventListener('change',()=>{page=1;render()});legacy.addEventListener('change',()=>{type=legacy.value;page=1;render()});form.querySelectorAll('button[data-type]').forEach(b=>b.addEventListener('click',()=>{type=b.dataset.type;page=1;render()}));
  function reset(){q.value='';topic.value='';month.value='';legacy.value='';type='';page=1;render()}
  form.addEventListener('reset',e=>{e.preventDefault();reset()});document.querySelector('#empty-reset').addEventListener('click',reset);form.addEventListener('submit',e=>{e.preventDefault();page=1;render()});window.addEventListener('popstate',()=>{readUrl();render(false)});
+ const series=document.querySelector('#konspirace-pod-lupou');
+ const tile=document.querySelector('.topic-link[href$="#konspirace-pod-lupou"]');
+ if (series && tile) tile.addEventListener('click',e=>{
+   if (e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+   e.preventDefault();
+   clearTimeout(timer);
+   if (location.href!==tile.href) history.pushState(null,'',tile.href);
+   readUrl();
+   render(false);
+   series.scrollIntoView({block:'start'});
+   series.focus({preventScroll:true});
+ });
  readUrl();render();
 })();

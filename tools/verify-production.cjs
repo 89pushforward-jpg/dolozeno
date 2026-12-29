@@ -1,6 +1,7 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const {ROOT,load,esc}=require('./model.cjs');
 const read=p=>fs.readFileSync(path.join(ROOT,'dist',p),'utf8');
+const shorts=require('../content/article-shorts.json').articles;
 const model=load(),published=model.articles.filter(a=>a.status==='published');
 const xml=read('sitemap.xml'),urls=[...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
 assert.equal(urls.length,new Set(urls).size,'duplicate sitemap URL');
@@ -22,6 +23,18 @@ for(const a of model.articles){
  if(a.status==='published'){
   assert.ok(xml.includes('https://dolozeno.cz'+a._url),a._slug+' sitemap');
   const html=read(a._url);assert.ok(html.includes(esc(a.title)));
+  const expected=shorts[a._slug]||[];
+  const ids=[...html.matchAll(/data-short="([\w-]{11})"/g)].map(m=>m[1]);
+  assert.deepEqual(ids,expected.map(v=>v.id),a._slug+' Short IDs');
+  if (expected.length) {
+    assert.ok(html.includes('</h1><div class="short-intro">'),a._slug+' video placement');
+    assert.ok(!html.includes('<iframe'),a._slug+' no external player before click');
+    for (const v of expected) {
+      assert.ok(html.includes('https://www.youtube.com/shorts/'+v.id));
+      assert.ok(html.includes('src="/img/shorts/'+v.id+'.jpg"'));
+      assert.ok(html.includes('https://www.youtube-nocookie.com/embed/'+v.id));
+    }
+  }
   const updated=jsonDate(a);
   const ld=[...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map(m=>JSON.parse(m[1])).find(x=>['Article','NewsArticle'].includes(x['@type']));
   assert.equal(ld.datePublished,a._date,a._slug+' original publication date');
@@ -34,6 +47,14 @@ for(const a of model.articles){
 for(const s of JSON.parse(fs.readFileSync(path.join(ROOT,'content/spisy.json'),'utf8')).filter(s=>s.status==='published'))for(const id of s.articleIds||[]){
  const html=read('clanky/'+id+'.html');assert.ok(html.includes('class="section article-spis"'),id+' dossier card');assert.ok(html.includes('href="'+esc(s.url)+'"'),id+' direct dossier link');assert.ok(html.includes('src="'+esc(s.image)+'"'),id+' dossier cover');assert.ok(html.indexOf('class="section article-spis"')>html.indexOf('class="sources"'),id+' dossier after sources');
 }
+const home=read('index.html'),episodes=require('../content/serie/videos.json');
+if (episodes.length) {
+  assert.ok(home.indexOf('id="mapa-zahad"')<home.indexOf('id="konspirace-pod-lupou"'));
+  assert.ok(home.indexOf('id="konspirace-pod-lupou"')<home.indexOf('id="archiv"'));
+  assert.ok(home.includes('class="mobile-series" href="#konspirace-pod-lupou"'));
+  assert.ok(home.includes('href="/?tema=konspirace#konspirace-pod-lupou"'));
+  for(const v of episodes)assert.ok(home.includes('data-episode="'+v.id+'"'));
+} else assert.ok(!home.includes('id="konspirace-pod-lupou"'));
 assert.ok(read('robots.txt').includes('Allow: /'));
 assert.ok(!read('robots.txt').includes('Disallow: /\n'));
 assert.ok(!read('_headers').includes('noindex'));
