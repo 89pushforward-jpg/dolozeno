@@ -910,5 +910,161 @@
     "large": "/assets/article-images/znamja-kosmicke-zrcadlo-hero-v1-1600.webp",
     "width": 1600,
     "height": 900
+  },
+  "img/murchison-hvezdny-prach-hero-v1.jpg": {
+    "small": "/assets/article-images/murchison-hvezdny-prach-hero-v1-720.webp",
+    "large": "/assets/article-images/murchison-hvezdny-prach-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/genesis-padak-hero-v1.jpg": {
+    "small": "/assets/article-images/genesis-padak-hero-v1-720.webp",
+    "large": "/assets/article-images/genesis-padak-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/frb-200428-galakticky-zablesk-hero-v1.jpg": {
+    "small": "/assets/article-images/frb-200428-galakticky-zablesk-hero-v1-720.webp",
+    "large": "/assets/article-images/frb-200428-galakticky-zablesk-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/hipparchos-hvezdy-pod-textem-hero-v1.jpg": {
+    "small": "/assets/article-images/hipparchos-hvezdy-pod-textem-hero-v1-720.webp",
+    "large": "/assets/article-images/hipparchos-hvezdy-pod-textem-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/huygens-ztracene-snimky-titanu-hero-v1.jpg": {
+    "small": "/assets/article-images/huygens-ztracene-snimky-titanu-hero-v1-720.webp",
+    "large": "/assets/article-images/huygens-ztracene-snimky-titanu-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/ngc2264-vanocni-stromek-hero-v1.jpg": {
+    "small": "/assets/article-images/ngc2264-vanocni-stromek-hero-v1-720.webp",
+    "large": "/assets/article-images/ngc2264-vanocni-stromek-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/rb47-svetlo-signal-a-archiv-hero-v1.jpg": {
+    "small": "/assets/article-images/rb47-svetlo-signal-a-archiv-hero-v1-720.webp",
+    "large": "/assets/article-images/rb47-svetlo-signal-a-archiv-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/hoba-meteorit-bez-krateru-hero-v1.jpg": {
+    "small": "/assets/article-images/hoba-meteorit-bez-krateru-hero-v1-720.webp",
+    "large": "/assets/article-images/hoba-meteorit-bez-krateru-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/giotto-zasah-kometarnim-prachem-hero-v1.jpg": {
+    "small": "/assets/article-images/giotto-zasah-kometarnim-prachem-hero-v1-720.webp",
+    "large": "/assets/article-images/giotto-zasah-kometarnim-prachem-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/gorman-svetlo-a-souboj-hero-v1.jpg": {
+    "small": "/assets/article-images/gorman-svetlo-a-souboj-hero-v1-720.webp",
+    "large": "/assets/article-images/gorman-svetlo-a-souboj-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/prospero-uspech-zrusene-rakety-hero-v1.jpg": {
+    "small": "/assets/article-images/prospero-uspech-zrusene-rakety-hero-v1-720.webp",
+    "large": "/assets/article-images/prospero-uspech-zrusene-rakety-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/nordlingen-diamanty-ve-zdech-hero-v1.jpg": {
+    "small": "/assets/article-images/nordlingen-diamanty-ve-zdech-hero-v1-720.webp",
+    "large": "/assets/article-images/nordlingen-diamanty-ve-zdech-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/montana-1950-film-a-identifikace-hero-v1.jpg": {
+    "small": "/assets/article-images/montana-1950-film-a-identifikace-hero-v1-720.webp",
+    "large": "/assets/article-images/montana-1950-film-a-identifikace-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/echo-1-telefon-pres-balon-hero-v1.jpg": {
+    "small": "/assets/article-images/echo-1-telefon-pres-balon-hero-v1-720.webp",
+    "large": "/assets/article-images/echo-1-telefon-pres-balon-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/erg-chech-002-ztraceny-svet-hero-v1.jpg": {
+    "small": "/assets/article-images/erg-chech-002-ztraceny-svet-hero-v1-720.webp",
+    "large": "/assets/article-images/erg-chech-002-ztraceny-svet-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/lubbock-1951-fotografie-a-svedectvi-hero-v1.jpg": {
+    "small": "/assets/article-images/lubbock-1951-fotografie-a-svedectvi-hero-v1-720.webp",
+    "large": "/assets/article-images/lubbock-1951-fotografie-a-svedectvi-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/mariner-mars-pastelky-hero-v1.jpg": {
+    "small": "/assets/article-images/mariner-mars-pastelky-hero-v1-720.webp",
+    "large": "/assets/article-images/mariner-mars-pastelky-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/eglin-radar-a-jistic-hero-v1.jpg": {
+    "small": "/assets/article-images/eglin-radar-a-jistic-hero-v1-720.webp",
+    "large": "/assets/article-images/eglin-radar-a-jistic-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/raketa-vlastni-hluk-hero-v1.jpg": {
+    "small": "/assets/article-images/raketa-vlastni-hluk-hero-v1-720.webp",
+    "large": "/assets/article-images/raketa-vlastni-hluk-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/phoenix-mars-mizejici-led-hero-v1.jpg": {
+    "small": "/assets/article-images/phoenix-mars-mizejici-led-hero-v1-720.webp",
+    "large": "/assets/article-images/phoenix-mars-mizejici-led-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/newgrange-slunecni-paprsek-v-hrobce-hero-v1.jpg": {
+    "small": "/assets/article-images/newgrange-slunecni-paprsek-v-hrobce-hero-v1-720.webp",
+    "large": "/assets/article-images/newgrange-slunecni-paprsek-v-hrobce-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/lageos-vzkaz-na-miliony-let-hero-v1.jpg": {
+    "small": "/assets/article-images/lageos-vzkaz-na-miliony-let-hero-v1-720.webp",
+    "large": "/assets/article-images/lageos-vzkaz-na-miliony-let-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/mimas-ocean-pod-kratory-hero-v1.jpg": {
+    "small": "/assets/article-images/mimas-ocean-pod-kratory-hero-v1-720.webp",
+    "large": "/assets/article-images/mimas-ocean-pod-kratory-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/charon-cerveny-pol-etan-hero-v1.jpg": {
+    "small": "/assets/article-images/charon-cerveny-pol-etan-hero-v1-720.webp",
+    "large": "/assets/article-images/charon-cerveny-pol-etan-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/socorro-ufo-stopy-zamora-1964-hero-v1.jpg": {
+    "small": "/assets/article-images/socorro-ufo-stopy-zamora-1964-hero-v1-720.webp",
+    "large": "/assets/article-images/socorro-ufo-stopy-zamora-1964-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "img/nebra-skryte-hvezdy-hero-v1.jpg": {
+    "small": "/assets/article-images/nebra-skryte-hvezdy-hero-v1-720.webp",
+    "large": "/assets/article-images/nebra-skryte-hvezdy-hero-v1-1600.webp",
+    "width": 1600,
+    "height": 900
   }
 }

@@ -20,7 +20,7 @@ function catalogue(articles, episodes) {
   return links;
 }
 
-function markup(items,intro) {
+function markup(items) {
   const play = '<svg width="23" height="23" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3.5v17L21 12Z"/></svg>';
   return `<div class="short-intro">
     <div class="short-stack">${items.map(({id,title,duration})=>{
@@ -28,7 +28,7 @@ function markup(items,intro) {
       return `<div class="short-item">
         <div class="short-window">
           <a class="short-play" href="https://www.youtube.com/shorts/${id}" data-short="${id}" aria-label="Přehrát na stránce – ${esc(title)}">
-            <img src="/img/shorts/${id}.jpg" width="270" height="480" alt="" fetchpriority="high">
+            <img src="/img/shorts/${id}.jpg" width="270" height="480" alt="" loading="lazy">
             <span>${play}</span><time datetime="${duration}">${m||0}:${(s||'0').padStart(2,'0')}</time>
           </a>
         </div>
@@ -36,7 +36,7 @@ function markup(items,intro) {
       </div>`;
     }).join('')}</div>
     <div class="short-lead"><span class="eyebrow amber">DOLOŽENO • YOUTUBE SHORTS</span>
-      <p>${esc(intro)}</p><small>Přehrávač YouTube se načte po kliknutí na video.</small>
+      <p>${items.length===1?esc(items[0].title):'Krátká videa k článku'}</p><small>Přehrávač YouTube se načte po kliknutí na video.</small>
       <a class="short-read" href="#text-clanku">Číst článek ↓</a>
     </div>
   </div>`;

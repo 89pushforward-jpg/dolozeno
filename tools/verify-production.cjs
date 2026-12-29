@@ -1,6 +1,7 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const {ROOT,load,esc}=require('./model.cjs');
 const read=p=>fs.readFileSync(path.join(ROOT,'dist',p),'utf8');
+const media=require('../assets/article-media-map.json');
 const shorts=require('../content/article-shorts.json').articles;
 const model=load(),published=model.articles.filter(a=>a.status==='published');
 const xml=read('sitemap.xml'),urls=[...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
@@ -27,7 +28,13 @@ for(const a of model.articles){
   const ids=[...html.matchAll(/data-short="([\w-]{11})"/g)].map(m=>m[1]);
   assert.deepEqual(ids,expected.map(v=>v.id),a._slug+' Short IDs');
   if (expected.length) {
-    assert.ok(html.includes('</h1><div class="short-intro">'),a._slug+' video placement');
+    const photo=media[a._image];
+    assert.ok(a._image && !a._image.includes('img/shorts/'),a._slug+' independent article image');
+    const cover=html.indexOf('<figure class="detail-cover">');
+    const video=html.indexOf('</figcaption></figure><div class="short-intro">');
+    assert.ok(cover>html.indexOf('</h1>') && video>cover && video<html.indexOf('class="article-body"'),a._slug+' video follows cover');
+    assert.ok(html.slice(cover,video).includes('src="'+(photo?.large||'/'+a._image)+'"'),a._slug+' detail hero');
+    assert.ok(html.includes('property="og:image" content="https://dolozeno.cz/'+a._image+'"'),a._slug+' social image');
     assert.ok(!html.includes('<iframe'),a._slug+' no external player before click');
     for (const v of expected) {
       assert.ok(html.includes('https://www.youtube.com/shorts/'+v.id));
@@ -46,6 +53,9 @@ for(const a of model.articles){
 }
 for(const s of JSON.parse(fs.readFileSync(path.join(ROOT,'content/spisy.json'),'utf8')).filter(s=>s.status==='published'))for(const id of s.articleIds||[]){
  const html=read('clanky/'+id+'.html');assert.ok(html.includes('class="section article-spis"'),id+' dossier card');assert.ok(html.includes('href="'+esc(s.url)+'"'),id+' direct dossier link');assert.ok(html.includes('src="'+esc(s.image)+'"'),id+' dossier cover');assert.ok(html.indexOf('class="section article-spis"')>html.indexOf('class="sources"'),id+' dossier after sources');
+}
+for (const file of ['index.html','web/map-articles.json','mapa-zahad.html']) {
+  assert.ok(!read(file).includes('/img/shorts/'),file+' independent article thumbnails');
 }
 const home=read('index.html'),episodes=require('../content/serie/videos.json');
 if (episodes.length) {
