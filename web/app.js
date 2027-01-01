@@ -1,7 +1,7 @@
 (()=>{
  'use strict';
  const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('#nav');
- const mobileNav=matchMedia('(max-width:600px)');
+ const mobileNav=matchMedia('(max-width:767px)');
  function setMenu(open){if(!menu||!nav)return;menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Zavřít nabídku':'Otevřít nabídku');nav.classList.toggle('open',open);nav.inert=mobileNav.matches&&!open;}
  menu?.addEventListener('click',()=>setMenu(menu.getAttribute('aria-expanded')!=='true'));
  nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));

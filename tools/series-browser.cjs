@@ -82,14 +82,14 @@ async function check(engine,device,name) {
       return y>=document.querySelector('.header').getBoundingClientRect().bottom && y<innerHeight/2;
     }));
     await titleInView();
-    if (await $('.menu-toggle').isVisible()) {
-      await page.evaluate(()=>scrollTo(0,0));
-      await $('.menu-toggle').click();
-      await $('#nav .mobile-series').click();
-      await wait(200);
-      await titleInView();
-      assert.equal(await $('.menu-toggle').getAttribute('aria-expanded'),'false');
-    }
+    await page.evaluate(()=>scrollTo(0,0));
+    if (await $('.menu-toggle').isVisible()) await $('.menu-toggle').click();
+    const seriesLink=$('#nav .nav-series');
+    assert.ok(await seriesLink.isVisible());
+    await seriesLink.click();
+    await wait(200);
+    await titleInView();
+    assert.equal(await $('.menu-toggle').getAttribute('aria-expanded'),'false');
     await $('.series-privacy button').click();
     assert.equal(await $('.episode').getAttribute('target'),'_blank');
     assert.equal(calls,0);

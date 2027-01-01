@@ -4,12 +4,16 @@ const read=p=>fs.readFileSync(path.join(ROOT,'dist',p),'utf8');
 const media=require('../assets/article-media-map.json');
 const shorts=require('../content/article-shorts.json').articles;
 const model=load(),published=model.articles.filter(a=>a.status==='published');
+const episodes=require('../content/serie/videos.json');
 const xml=read('sitemap.xml'),urls=[...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
 assert.equal(urls.length,new Set(urls).size,'duplicate sitemap URL');
 assert.equal(urls.length,published.length+3,'unexpected sitemap entries');
 for(const url of urls){
  const u=new URL(url);assert.equal(u.origin,'https://dolozeno.cz');
  const file=u.pathname==='/'?'index.html':u.pathname.slice(1),html=read(file);
+ const nav=html.match(/<nav id="nav"[^>]*>(.*?)<\/nav>/s)?.[1]||'';
+ const anchor=(u.pathname==='/'?'':'/')+'#konspirace-pod-lupou';
+ assert.equal(nav.includes('<a class="nav-series" href="'+anchor+'">Konspirace pod lupou</a>'),episodes.length>0,file+' series navigation');
  assert.ok(html.includes('rel="canonical" href="'+url+'"'),file+' canonical');
  assert.ok(html.includes('content="index,follow"'),file+' indexable');
  assert.ok(!/noindex/i.test(html),file+' noindex');
@@ -57,11 +61,10 @@ for(const s of JSON.parse(fs.readFileSync(path.join(ROOT,'content/spisy.json'),'
 for (const file of ['index.html','web/map-articles.json','mapa-zahad.html']) {
   assert.ok(!read(file).includes('/img/shorts/'),file+' independent article thumbnails');
 }
-const home=read('index.html'),episodes=require('../content/serie/videos.json');
+const home=read('index.html');
 if (episodes.length) {
   assert.ok(home.indexOf('id="mapa-zahad"')<home.indexOf('id="konspirace-pod-lupou"'));
   assert.ok(home.indexOf('id="konspirace-pod-lupou"')<home.indexOf('id="archiv"'));
-  assert.ok(home.includes('class="mobile-series" href="#konspirace-pod-lupou"'));
   assert.ok(home.includes('href="/?tema=konspirace#konspirace-pod-lupou"'));
   for(const v of episodes)assert.ok(home.includes('data-episode="'+v.id+'"'));
 } else assert.ok(!home.includes('id="konspirace-pod-lupou"'));
