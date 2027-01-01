@@ -2296,5 +2296,60 @@
         "articleSource": "https://www.landesmuseum-vorgeschichte.de/en/nebra-sky-disc/the-phases-of-the-sky-disc"
       }
     ]
+  },
+  "drazdansky-kodex-navrat-venuse": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 51.028,
+        "lon": 13.736,
+        "place": "Drážďany · Saská zemská a univerzitní knihovna",
+        "precision": "locality",
+        "note": "Zde je dnes uložen mayský kodex. Přesné místo vzniku Venušiny tabulky neznáme.",
+        "source": "https://www.slub-dresden.de/en/explore/manuscripts/the-dresden-maya-codex/content",
+        "articleSource": "https://www.slub-dresden.de/en/explore/manuscripts/the-dresden-maya-codex/content"
+      }
+    ]
+  },
+  "go-fast-ufo-paralaxa": {
+    "view": "zeme",
+    "locations": [
+      {
+        "lat": 29,
+        "lon": -79.5,
+        "place": "Atlantik u východního pobřeží Floridy",
+        "precision": "region",
+        "note": "Orientační bod v oblasti záznamu Go Fast. Přesnou polohu objektu zveřejněné údaje neurčují.",
+        "source": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf",
+        "articleSource": "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_GoFast_Case_Resolution_Card_Methodology_Final.pdf"
+      }
+    ]
+  },
+  "arrokoth-hvezdy-za-snehulakem": {
+    "view": "slunecni-soustava",
+    "locations": [
+      {
+        "body": "Arrokoth",
+        "place": "Arrokoth · Kuiperův pás",
+        "precision": "body",
+        "note": "Schematická poloha tělesa za drahou Neptunu. Sonda New Horizons kolem něj proletěla 1. ledna 2019.",
+        "source": "https://www.nasa.gov/missions/new-horizons-evocative-farewell-glance-at-ultima-thule/",
+        "articleSource": "https://www.nasa.gov/missions/new-horizons-evocative-farewell-glance-at-ultima-thule/"
+      }
+    ]
+  },
+  "spis-wow": {
+    "view": "hluboky-vesmir",
+    "locations": [
+      {
+        "place": "Střelec · oblast signálu Wow!",
+        "ra": 285,
+        "dec": -27,
+        "precision": "direction",
+        "source": "https://www.seti.org/research/seti-101/the-wow-signal",
+        "note": "Orientační oblast ve Střelci. Signál měl dvě možné polohy a neznámou vzdálenost; bod není identifikovaný zdroj.",
+        "articleSource": "https://herohero.co/zestfulbjtkaipdhbovp/post/bjtkaipdhbovpzhmkeizgmjktwcfeyyq"
+      }
+    ]
   }
 }

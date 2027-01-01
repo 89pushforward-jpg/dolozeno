@@ -4,7 +4,9 @@
 
 ## Odkud se berou díly
 
-V náhledu je jeden potvrzený díl. Příkaz `node tools/series-source.cjs` čte [veřejný kanálový feed](https://www.youtube.com/feeds/videos.xml?channel_id=UC0pB907lFNJ6GXoiWrf8CgA) a porovnává ID a skutečný čas zveřejnění Shorts s uloženým výběrem. Ve feedu jsou i ranní videa. Samotná přítomnost ve feedu, čas, délka ani název neopravňují k zařazení. Starší díl může z krátkého feedu vypadnout, aniž by byl smazán.
+Při redakční aktualizaci použijte pro projekt `dolozeno` výpis LEAF Social Manager `list_scheduled_posts`. Ověřte současně `platform=youtube`, `slot=evening`, `series=konspiracy_debunk` a `state=confirmed`. Porovnejte `post_id` s veřejnými Shorts kanálu Doloženo CZ a ověřte možnost přehrávání přes oEmbed. Do repozitáře patří pouze veřejné údaje o dílu a jeho náhledy.
+
+Příkaz `node tools/series-source.cjs` čte [veřejný kanálový feed](https://www.youtube.com/feeds/videos.xml?channel_id=UC0pB907lFNJ6GXoiWrf8CgA) a porovnává ID a skutečný čas zveřejnění Shorts s uloženým výběrem. Ve feedu jsou i ranní videa. Samotná přítomnost ve feedu, čas, délka ani název neopravňují k zařazení. Starší díl může z krátkého feedu vypadnout, aniž by byl smazán.
 
 **Automatické přidávání zatím neběží.** Samostatný veřejný playlist série nebyl na kanálu dostupný. Zdrojový kód webu nemá přístup k potvrzením LEAF. Publikační workflow se nezměnilo.
 

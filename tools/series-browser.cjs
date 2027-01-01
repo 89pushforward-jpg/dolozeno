@@ -45,8 +45,11 @@ async function check(engine,device,name) {
         return route.abort();
       }
       if (req.url().includes('/serie/') && missing) return route.abort();
-      if (req.resourceType()!=='document' || total===1) return route.continue();
-      const videos=Array.from({length:total},(_,i)=>({...sample,id:id(i),title:sample.title+' '+i}));
+      if (req.resourceType()!=='document') return route.continue();
+      // Keep the single-episode test independent of the growing public catalogue.
+      const videos=total===1
+        ? [{...sample,id:'soAP8hAQFeI',thumbnails:['/serie/soAP8hAQFeI-hqdefault.jpg']}]
+        : Array.from({length:total},(_,i)=>({...sample,id:id(i),title:sample.title+' '+i}));
       const {section,link}=series(videos,6);
       return route.fulfill({contentType:'text/html; charset=utf-8',body:html
         .replace(/<section id="konspirace-pod-lupou"[\s\S]*?<\/section>/,()=>section)

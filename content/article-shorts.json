@@ -574,6 +574,30 @@
         "publishedAt": "2026-10-08T16:28:41Z",
         "duration": "PT1M39S"
       }
+    ],
+    "drazdansky-kodex-navrat-venuse": [
+      {
+        "id": "CneLpkopi-k",
+        "title": "Jak Mayové předvídali návrat Venuše?",
+        "publishedAt": "2026-12-30T09:45:37Z",
+        "duration": "PT1M40S"
+      }
+    ],
+    "go-fast-ufo-paralaxa": [
+      {
+        "id": "iPvMSEDaFF8",
+        "title": "UFO Go Fast: Co opravdu ukázal záznam námořnictva?",
+        "publishedAt": "2026-12-31T09:34:14Z",
+        "duration": "PT1M33S"
+      }
+    ],
+    "arrokoth-hvezdy-za-snehulakem": [
+      {
+        "id": "tDkAkP5TsKg",
+        "title": "Je Arrokoth opravdu sněhulák? Co odhalily mizející hvězdy za Plutem",
+        "publishedAt": "2027-01-01T09:26:42Z",
+        "duration": "PT1M30S"
+      }
     ]
   }
 }
